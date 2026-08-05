@@ -5,6 +5,7 @@ import Card from "../../../src/components/Card";
 import Input from "../../../src/components/Input";
 import Button from "../../../src/components/Button";
 import { spacing } from "@/src/theme";
+import { router } from "expo-router";
 
 export default function LoginScreen() {
   return (
@@ -19,10 +20,11 @@ export default function LoginScreen() {
         <Card style={{ marginBottom: spacing.md }}>
             <Input placeholder="Usuário" style={{ marginVertical: spacing.md }}/>
             <Input placeholder="Senha" secureTextEntry style={{ marginVertical: spacing.md }}/>
-            <Button title="Entrar" onPress={() => {}}/>
+            <Button title="Entrar" onPress={() => {router.replace("/(app)/dashboard")}}/>
         </Card>
 
     </Screen>
+
 
   );
 }
