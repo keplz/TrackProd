@@ -3,6 +3,7 @@ import {
   StyleSheet,
   View,
   ViewStyle,
+  StyleProp,
 } from "react-native";
 
 import {
@@ -14,7 +15,7 @@ import {
 
 interface CardProps {
   children: ReactNode;
-  style?: ViewStyle;
+  style?: StyleProp<ViewStyle>;
 }
 
 export default function Card({
